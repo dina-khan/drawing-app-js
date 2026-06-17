@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="lib/p5.min.js"></script>
+    <script src="lib/p5.dom.js"></script>
+
+    <script src="sketch.js"></script>
+
+    <!-- add extra scripts below -->
+    <script src="toolbox.js"></script>
+    <script src="colourPalette.js"></script>
+    <script src="helperFunctions.js"></script>
+    
+    <script src="tools/mirrorDrawTool.js"></script>
+    <script src="tools/sprayCanTool.js"></script>
+    
+    <!-- adding scripts for the extensions I worked on   -->
+    <script src="tools/shapes.js"></script>
+    <script src="tools/imageUpload.js"></script>
+    <script src="tools/textUpload.js"></script>
+    <script src="tools/bucketTool.js"></script>
+    <script src="tools/scissors.js"></script>
+    <script src="tools/magicselect.js"></script>
+    <script src="tools/freehandExtensions.js"></script>
+    <script src="tools/Editables.js"></script>
+      
+    <!-- adding scripts for each shape sub-extension in the shapes extension     -->
+    <script src="shapes/Triangle.js"></script>
+    <script src="shapes/HalfTriangle.js"></script>
+    <script src="shapes/Circle.js"></script>
+    <script src="shapes/Ellipse.js"></script>
+    <script src="shapes/Square.js"></script>
+    <script src="shapes/Rectangle.js"></script>
+    <script src="shapes/Parallellogram.js"></script>
+    <script src="shapes/Diamond.js"></script>
+    <script src="shapes/HorizontalArrow.js"></script>
+    <script src="shapes/VerticalArrow.js"></script>
+    <script src="shapes/Obround.js"></script>
+    <script src="shapes/Squircle.js"></script>
+    
+    <!-- adding scripts for each drawing stroke sub-extension in the freehand extension-->
+    <script src="strokes/pencilTool.js"></script>
+    <script src="strokes/penTool.js"></script>
+    <script src="strokes/highlighterTool.js"></script>
+    <script src="strokes/eraserTool.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+  	<div class="wrapper">
+      <div class="box header">
+          
+          Drawing App<br>
+
+        <button id="clearButton">Clear</button>
+        <button id="saveImageButton">Save Image</button>
+        
+        <!-- creating an undo and redo button-->
+        <button id="undoButton">Undo</button>
+        <button id="redoButton">Redo</button>
+              
+      </div>
+        
+      <div class="box" id="sidebar"></div>
+      <div id="content" ></div>
+      <div class="box options" id="options"></div>
+        
+      <!--  creating a grid for the colourpallete  -->
+      <div class="box colourPalette">
+          
+          <!--   START OF MY ORIGINAL CODE   -->
+          
+          <!-- heading for the basic colours palette -->
+          <div id ='basicPaletteHeading'>Basic Colours</div>
+          <!-- creating the palette of basic colours-->
+          <div class='basicPalette'></div>
+          
+          <!-- heading for the custom colours palette -->
+          <div id ='customPaletteHeading'>Custom Colours</div>
+          <!-- custom colours palette-->
+          <div class='customPalette'></div> 
+          <!-- custom colour picker area -->
+          <div id = 'customPicker'>
+              <!-- button for adding the input colour to the custom palette -->
+              <br><button id='addCustomColour'><b>Add colour</b></button>
+              <!-- creating an input colour picker-->
+              <input type="color" id="customColour">
+          </div>
+          
+          <!--   END OF MY ORIGINAL CODE   -->
+          
+      </div>
+      
+	</div>
+  </body>
+</html>

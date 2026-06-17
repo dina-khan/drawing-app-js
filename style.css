@@ -1,0 +1,273 @@
+html, body {
+  margin: 0px;
+  height: 100%;
+  overflow:hidden;
+}
+
+/*styling input areas, select lists, and buttons*/
+input, select, button {
+    background-color: #ebc9bb;
+}
+
+/*styling input areas,select lists and buttons 
+when the mouse hovers over them*/
+input:hover,
+select:hover,
+button:hover{
+    background-color:#b47a64;
+}
+
+/*styling range input fields*/
+input[type="range"]::-webkit-slider-runnable-track {
+    background-color: #ebc9bb;
+    border-style:solid;
+    border-color: #b47a64;
+    border-radius:5px; 
+}
+
+.header {
+	grid-area: header;
+	font-family: Helvetica, sans-serif;
+    background-color:#b47a64;
+    text-align:center;
+    border-bottom-style: dashed;
+    border-color: white;   
+}
+
+#content {
+	grid-area: content;
+    border-style:solid;
+}
+
+#sidebar {
+	grid-area: sidebar;
+    white-space: nowrap;
+    overflow:hidden;
+    background-color:#dca18b;
+    display:grid;
+    grid-template-rows:1fr 1fr;
+    grid-template-columns:repeat(5,100px);
+}
+
+/*styling the items in the toolbox*/
+.sideBarItem{
+	max-height: 70px;
+	max-width: 70px;
+	padding:4px;
+    margin-left: 10px;
+    margin-top: 2px;
+}
+
+/*common styling for the toolbox items, 
+shapesbox items, and freehand strokes items*/
+.sideBarItem,
+.shapesItem,
+.strokesItem {
+    display:inline-block;
+    background-color:#ebc9bb;
+}
+
+/*common styling for the toolbox items, 
+shapesbox items, and freehand strokes items
+when the mouse hovers over them*/
+.sideBarItem:hover,
+.shapesItem:hover,
+.strokesItem:hover{
+    background-color:#b47a64;
+}
+
+/*styling toolbox item images*/
+.sideBarItem img{
+	max-height: 65px;
+	max-Width:65px;
+    border-radius:10px;
+    padding:2px;
+}
+
+/*styling freehand strokes items*/
+.strokesItem{
+	max-height: 70px;
+	max-width: 70px;
+	padding:5px;
+    margin:5px;
+}
+
+/*styling freehand strokes images*/
+.strokesItem img{
+	max-height: 70px;
+	max-Width:70px;
+    border-radius:10px;
+}
+
+/*styling shape items in the shapesbox*/
+.shapesItem{
+	height: 40px;
+	width: 40px;
+	padding:5px;
+    margin:5px;
+}
+
+/*styling images of the shape items*/
+.shapesItem img{
+	max-height: 40px;
+	max-Width:40px;
+    border-radius: 10px;  
+}
+
+/*styling the colour palette grid*/
+.colourPalette{
+	grid-area: colourP;
+    display:grid;
+    grid-template-areas: 
+        "basicheading basicheading"
+        "basicpalette basicpalette"
+        "customheading custompicker"
+        "custompalette custompicker";
+	grid-template-rows: 20px 60px 20px 60px;
+    grid-template-columns: 180px 100px;
+    background-color: #b47a64;
+}
+
+/*common styling for the basic palette and custom palette*/
+.basicPalette,
+.customPalette{
+    display:flex;
+	flex-direction:grid;
+	flex-flow: wrap;
+    background-color:#ebc9bb;
+    border-radius:5px;
+}
+
+/*styling the basic palette*/
+.basicPalette{
+    grid-area:basicpalette;
+    margin-right:5px;
+    margin-left:5px;
+}
+
+/*styling the custom palette*/
+.customPalette {
+    grid-area: custompalette;
+}
+
+/* start of code inspired by 
+https://codingartistweb.com/2021/09/styling-input-type-color-pure-css-tutorial/*/
+
+/*styling colour input areas*/
+#customColour,
+#outlineColour,
+#eraserColour { 
+    appearance:none;
+    width: 80px;
+    height: 40px;
+    background-color: transparent;
+    border:none;
+}
+
+/*styling the input colour swatch*/
+/*using the prefixes -webkit and -moz for browser compatability*/
+#customColour::-webkit-color-swatch,
+#outlineColour::-webkit-color-swatch,
+#eraserColour::-webkit-color-swatch {
+    border-radius: 17px;
+    background:url("assets/color-palette_4437923.png");/*image from https://www.freepik.com/icon/color-palette_4437923*/
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#customColour::-moz-color-swatch,
+#outlineColour::-moz-color-swatch,
+#eraserColour::-moz-color-swatch {
+    border-radius: 17px;
+    background:url("assets/color-palette_4437923.png");/*image from https://www.freepik.com/icon/color-palette_4437923*/
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/*styling the input colour swatch when the mouse hovers over it*/
+#customColour::-webkit-color-swatch:hover, 
+#outlineColour::-webkit-color-swatch:hover,
+#eraserColour::-webkit-color-swatch:hover {
+    border-style:solid;
+    border-color: #ebc9bb;
+    border-width: thick;
+}
+
+#customColour::-moz-color-swatch:hover,
+#outlineColour::-moz-color-swatch:hover,
+#eraserColour::-moz-color-swatch:hover {
+    border-style:solid;
+    border-color: #ebc9bb;
+    border-width: thick;
+}
+
+/* end of code inspired by 
+https://codingartistweb.com/2021/09/styling-input-type-color-pure-css-tutorial/*/
+
+/*styling the heading of the custom palette*/
+#customPaletteHeading {
+    grid-area: customheading;
+}
+
+/*styling the heading of the basic palette*/
+#basicPaletteHeading {
+    grid-area: basicheading;
+}
+
+/*common styling for the basic palette 
+heading and custom palette heading*/
+#basicPaletteHeading,
+#customPaletteHeading {
+    text-align:center;
+    font-size: 15px;
+    color:white;
+    padding-bottom: 4px;
+}
+
+/*styling the custom colourpicker area*/
+#customPicker {
+    grid-area: custompicker;
+    text-align: center;
+}
+
+.options {
+	grid-area: options;
+	padding: 15px;
+    background-color: #557070;
+    text-align:center;
+    color:#ebc9bb;
+    
+  overflow-y:scroll;
+  overflow-x:hidden;
+}
+
+.colourSwatches {
+	box-sizing: border-box;
+	width: 20px;
+	height: 20px;
+	max-height: 40px;
+	max-width: 40px;
+	margin: 5px;
+    box-shadow: 2px 2px 5px #b47a64;
+    border-radius: 5px;
+    border-style: ridge;
+    border-color: #ebc9bb;
+    border-width: thick;
+}
+
+.wrapper {
+    display: grid;
+    height: 100%;
+    width:100%;
+    grid-template-columns: 280px 1fr;
+    grid-template-rows: 50px 85px 85px  1fr ;
+    grid-template-areas:
+            "header header "
+            "colourP sidebar "
+            "colourP sidebar "
+            "options content ";
+    background-color: black;
+}
+
+.box {
+  font-size: 120%;
+}
