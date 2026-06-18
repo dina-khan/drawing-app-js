@@ -4,8 +4,12 @@
 > object-oriented JavaScript.
 
 **Tech Stack:** p5.js · JavaScript · HTML · CSS
+ 
 
-🎨 **[Open in Browser](https://dina-khan.github.io/drawing-app-js/)**  
+🎨 **[Try it in Browser](https://dina-khan.github.io/drawing-app-js/)**  
+
+🎬 **[Video Demo](https://drive.google.com/file/d/1WFZyaPe6b4Use8dhnHZJufQLmuRS41OE/view?usp=sharing)**
+
 📄 **[Project Logs](docs/project-logs.pdf)**
 
 ---
